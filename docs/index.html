@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeaseLaunch - Risk-Free Tenant Placement</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    .hero { background: #f7f7f7; text-align: center; padding: 50px; }
+    .container { max-width: 600px; margin: auto; padding: 20px; }
+    input, button { width: 100%; padding: 10px; margin: 10px 0; }
+    button { background: #007BFF; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Fill Your Vacant Units in 30 Days — Guaranteed</h1>
+    <p>Pay only if we deliver qualified tenants. Human-verified + AI-powered workflow.</p>
+  </div>
+
+  <div class="container">
+    <form id="pilotForm">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="text" name="address" placeholder="Property Address" required>
+      <input type="number" name="units" placeholder="Number of Vacant Units" required>
+      <input type="number" name="rent" placeholder="Monthly Rent" required>
+      <button type="submit">Start Risk-Free Pilot</button>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById('pilotForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Form submitted! In a real deployment, data would go to your Bubble database.');
+    });
+  </script>
+</body>
+</html>
